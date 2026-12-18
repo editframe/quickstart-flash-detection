@@ -1,0 +1,9 @@
+{
+  "steps": {
+    "scan": {
+      "type": "endpoint",
+      "granularity": { "mode": "segment", "window_ms": 10000, "overlap_ms": 2000 },
+      "with": { "endpoint_id": "00000000-0000-4000-8000-000000000000", "max_concurrency": 8 }
+    }
+  }
+}
